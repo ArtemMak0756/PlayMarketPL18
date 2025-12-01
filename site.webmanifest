@@ -1,0 +1,18 @@
+{
+"name": "Travonessimo – Odkryj świat gier dostępny w jednym momencie",
+  "short_name": "Travonessimo - Od",
+"description": "Travonessimo to przestrzeń, w której znajdziesz rzetelne i szczegółowe recenzje gier mobilnych. Przegląd funkcji, mocne i słabsze strony, komentarze graczy oraz bogate galerie ułatwią Ci wybór najbardziej angażujących tytułów w krótkim czasie.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "pl",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
